@@ -40,6 +40,7 @@ public class BrowserManager {
         return new byte[0];
     }
 
+    //setUP
     public void setUp() {
         logger.info("Setting up Playwright...");
         // Get viewport size of screen
